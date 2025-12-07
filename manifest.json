@@ -1,0 +1,15 @@
+{
+  "name": "Barsam weblog",
+  "short_name": "Barsam weblo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f1b",
+  "theme_color": "#00CCCC",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
